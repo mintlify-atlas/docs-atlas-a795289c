@@ -1,0 +1,146 @@
+{
+  "projectType": "saas",
+  "projectName": "BidSphere",
+  "projectDescription": "A blockchain-powered auction platform with real-time bidding, user management, and secure escrow transactions.",
+  "theme": "maple",
+  "primaryColor": "#2563eb",
+  "lightColor": "#3b82f6",
+  "darkColor": "#1e40af",
+  "navigation": {
+    "tabs": [
+      {
+        "tab": "Documentation",
+        "groups": [
+          {
+            "group": "Get Started",
+            "pages": [
+              "introduction",
+              "quickstart",
+              "installation"
+            ]
+          },
+          {
+            "group": "User Guide",
+            "pages": [
+              "user-guide/authentication",
+              "user-guide/creating-listings",
+              "user-guide/bidding",
+              "user-guide/dashboard",
+              "user-guide/profile-management"
+            ]
+          },
+          {
+            "group": "Admin Guide",
+            "pages": [
+              "admin-guide/overview",
+              "admin-guide/user-management",
+              "admin-guide/listing-moderation",
+              "admin-guide/system-monitoring"
+            ]
+          },
+          {
+            "group": "Configuration",
+            "pages": [
+              "configuration/environment-variables",
+              "configuration/deployment",
+              "configuration/troubleshooting"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "Developer Guide",
+        "groups": [
+          {
+            "group": "Architecture",
+            "pages": [
+              "developer/architecture-overview",
+              "developer/project-structure",
+              "developer/state-management"
+            ]
+          },
+          {
+            "group": "Blockchain Integration",
+            "pages": [
+              "developer/blockchain/web3-setup",
+              "developer/blockchain/smart-contracts",
+              "developer/blockchain/bidding-escrow"
+            ]
+          },
+          {
+            "group": "API Reference",
+            "pages": [
+              "api/authentication",
+              "api/listings",
+              "api/bidding",
+              "api/media-upload",
+              "api/user-management"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "Components",
+        "groups": [
+          {
+            "group": "Core Components",
+            "pages": [
+              "components/navbar",
+              "components/footer",
+              "components/search-bar",
+              "components/product-item"
+            ]
+          },
+          {
+            "group": "Feature Components",
+            "pages": [
+              "components/product-listing",
+              "components/product-drawer",
+              "components/latest-auctions",
+              "components/popular-auctions"
+            ]
+          },
+          {
+            "group": "Context Providers",
+            "pages": [
+              "components/auth-context",
+              "components/shop-context",
+              "components/theme-context"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "keyFeatures": [
+    "Blockchain-powered bidding with Ethereum escrow",
+    "Real-time auction system with multiple status states",
+    "User authentication with email verification",
+    "Product listing creation with image uploads",
+    "User dashboard for inventory and transaction management",
+    "Admin dashboard for platform oversight and moderation",
+    "Search and filtering for auction discovery",
+    "Dark/light theme support",
+    "Media CDN integration"
+  ],
+  "publicApiSurface": [
+    "/api/auth/register",
+    "/api/auth/login",
+    "/api/auth/verify-email",
+    "/api/listing/create",
+    "/api/listing/{id}",
+    "/api/listing/terminate/{id}",
+    "/api/bid/place",
+    "/api/media/upload",
+    "/api/user/profile",
+    "/api/session/delete",
+    "AuthContext (isLoggedIn, login, logout)",
+    "ShopContext (search, products, currency)",
+    "ThemeContext (isLightTheme, toggleTheme)",
+    "ProductListing component",
+    "UserDashboard component",
+    "AdminDashboard component",
+    "Navbar component",
+    "ProductItem component"
+  ]
+}
